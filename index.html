@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
-<title>小島 3D（Unity）</title>
+<title>小島日誌</title>
 <meta name="claude:search" content="A Unity-built 3D replay of a small simulated island society, made of smooth toy-like shapes. Pick a day and play it back: residents walk, talk in speech bubbles, and buildings rise through scaffolding. Tap a resident to follow them and see their mood page, or tap the bulletin board, campfire, office or a building site for details. Like a city-builder diorama.">
 <style>
 html,body{margin:0;height:100%;overflow:hidden;background:#cfe9ee;font-family:"Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif;color:#24323a}
@@ -18,11 +18,11 @@ html,body{margin:0;height:100%;overflow:hidden;background:#cfe9ee;font-family:"N
 </head>
 <body>
 <canvas id="c" tabindex="-1"></canvas>
-<div id="load"><h1>小島 3D</h1><div id="bar"><i id="fill"></i></div><div id="msg">載入中（約 19 MB）…</div></div>
+<div id="load"><h1>小島日誌</h1><div id="bar"><i id="fill"></i></div><div id="msg">載入中（約 19 MB）…</div></div>
 <script>
 {
   const canvas=document.getElementById('c'),fill=document.getElementById('fill'),msg=document.getElementById('msg'),load=document.getElementById('load');
-  const config={dataUrl:'Build/Web.data.unityweb',frameworkUrl:'Build/Web.framework.js.unityweb',codeUrl:'Build/Web.wasm.unityweb',streamingAssetsUrl:'StreamingAssets',companyName:'Island',productName:'小島3D',productVersion:'1.0',
+  const config={dataUrl:'Build/Web.data.unityweb',frameworkUrl:'Build/Web.framework.js.unityweb',codeUrl:'Build/Web.wasm.unityweb',streamingAssetsUrl:'StreamingAssets',companyName:'Island',productName:"小島日誌",productVersion:'1.0',
     showBanner:(t,type)=>{if(type==='error')msg.textContent='出錯了：'+t}};
   const s=document.createElement('script');s.src='Build/Web.loader.js';
   s.onload=()=>{createUnityInstance(canvas,config,p=>{fill.style.width=Math.round(p*100)+'%';msg.textContent='載入中 '+Math.round(p*100)+'%'})
